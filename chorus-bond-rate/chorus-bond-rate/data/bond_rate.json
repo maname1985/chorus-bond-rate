@@ -1,0 +1,15 @@
+{
+  "date": "",
+  "time": "",
+  "medoDanga": null,
+  "resultValue": null,
+  "medoPrice": null,
+  "medoSusu": null,
+  "testBondAmount": 1000000,
+  "changed": false,
+  "lastCheck": "",
+  "lastCheckStatus": "init",
+  "previousDanga": null,
+  "previousDate": null,
+  "history": []
+}
